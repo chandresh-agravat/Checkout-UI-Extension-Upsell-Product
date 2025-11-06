@@ -1,0 +1,11 @@
+{
+  "name": "checkout-upsell-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "shopify app dev"
+  },
+  "dependencies": {
+    "@shopify/ui-extensions-react": "^0.27.0"
+  }
+}

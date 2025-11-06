@@ -1,0 +1,7 @@
+name = "Dynamic Collection Upsell"
+type = "checkout_ui_extension"
+extension_points = ["purchase.checkout.block.render"]
+
+[metadata]
+# Optional: specify your extension ui entry file
+entrypoint = "src/Checkout.jsx"
